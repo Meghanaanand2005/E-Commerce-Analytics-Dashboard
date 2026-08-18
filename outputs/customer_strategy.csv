@@ -1,0 +1,5 @@
+Customer_Segment,Priority,Strategy,Recommended_Actions
+High-Value Active,VERY HIGH,Retention & loyalty,"Loyalty rewards, premium offers, personalized recommendations, early access to new products"
+High-Value At Risk,CRITICAL,Win-back campaign,"Personalized offers, limited-time discounts, reminder campaigns, targeted email/SMS"
+Active Low-Value,HIGH,Customer development,"Cross-selling, product bundles, free-shipping thresholds, category recommendations"
+Low-Value Dormant,MEDIUM,Reactivation,"Low-cost campaigns, reactivation discounts, personalized reminders"
